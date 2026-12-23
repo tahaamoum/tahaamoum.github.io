@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Taha Amoum</title>
+<meta name="description" content="Taha Amoum, first-year Software Engineering co-op student at uOttawa. Projects in Python, JavaScript and more.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@500&display=swap">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6fd}
+a{color:#1b2470}a:hover{color:#3f56c4}
+button:focus-visible,a:focus-visible{outline:3px solid #b8468e;outline-offset:3px}
+#pills button{font-family:inherit;font-size:16px;font-weight:500;min-height:44px;padding:0 18px;border-radius:22px;cursor:pointer;border:1px solid #cfd6f2;background:#fff;color:#1b2470}
+#pills button[aria-pressed=true]{background:#1b2470;border-color:#1b2470;color:#fff}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<div style="background: #f4f6fd; color: #1b2470; font-family: 'IBM Plex Sans', 'IBM Plex Sans Arabic', sans-serif; font-size: 17px; line-height: 1.55">
+
+<div id="top" style="background-color: #b3d0fc; background-image: linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(rgba(255,255,255,0.28) 1px, transparent 1px), linear-gradient(160deg, #a5c8fa 0%, #bfd8ff 55%, #dbe6ff 100%); background-size: 25% 100%, 100% 180px, 100% 100%; overflow: hidden">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px) 56px">
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 32px; padding: 20px 0 8px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; font-weight: 700; text-decoration: none; padding: 10px 0">Taha Amoum</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 4px 28px; font-weight: 500">
+<a href="#projects" style="text-decoration: none; padding: 10px 0">Projects</a>
+<a href="#about" style="text-decoration: none; padding: 10px 0">About</a>
+<a href="#contact" style="text-decoration: none; padding: 10px 0">Contact</a>
+</nav>
+</header>
+
+<section style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px 16px">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 24px; padding: 24px 0">
+<h1 style="margin: 0; font-size: clamp(44px, 5.6vw, 72px); line-height: 1; font-weight: 700; letter-spacing: -0.035em">I build software that picks up a signal.</h1>
+<p style="margin: 0; font-size: 19px; max-width: 40ch; color: #2b3784">I'm Taha, a first-year Software Engineering co-op student at uOttawa. Right now I'm on a team of 12 building ground stations that record satellite passes.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#projects" style="background: #1b2470; color: #ffffff; font-weight: 600; text-decoration: none; padding: 12px 24px; border-radius: 26px">See my projects</a>
+<a href="https://github.com/tahaamoum" style="background: #ffffff; font-weight: 600; text-decoration: none; padding: 12px 24px; border-radius: 26px">GitHub</a>
+</div>
+</div>
+<div style="flex: 1.7 1 420px; min-width: 0; max-width: 680px; margin: 0 auto">
+<canvas id="globe" role="img" aria-label="A 3D globe. A signal spreads out from Ottawa while six numbered satellites, one for each project, orbit around it." style="display: block; width: 100%; aspect-ratio: 1 / 1; touch-action: pan-y; cursor: grab"></canvas>
+</div>
+</section>
+
+<section aria-label="Pick a satellite" style="background: #ffffff; border-radius: 24px; padding: clamp(18px, 2.4vw, 28px); box-shadow: 0 12px 40px rgba(43, 62, 158, 0.14)">
+<div id="pills" style="display: flex; flex-wrap: wrap; gap: 8px"></div>
+<p style="margin: 18px 0 0; font-size: 19px; min-height: 60px; max-width: 74ch"><strong id="satName" style="font-weight: 700">Satellite Ground Station Network.</strong> <span id="satLine">Raspberry Pi stations that record satellites as they pass overhead. In progress with a team of 12.</span></p>
+</section>
+</div>
+</div>
+
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px)">
+<section id="projects" style="padding: 88px 0">
+<h2 style="margin: 0 0 28px; font-size: 40px; line-height: 1.1; font-weight: 700; letter-spacing: -0.025em">Projects</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<article style="flex: 1 1 100%; box-sizing: border-box; background: #1b2470; color: #ffffff; border-radius: 24px; padding: clamp(24px, 4vw, 44px); display: flex; flex-wrap: wrap; gap: 20px 56px">
+<div style="flex: 1 1 300px"><p style="margin: 0 0 10px; color: #f3c3ea; font-weight: 500">In progress since December 2026</p><h3 style="margin: 0; font-size: 34px; line-height: 1.12; font-weight: 700; letter-spacing: -0.02em">Satellite Ground Station Network</h3></div>
+<div style="flex: 1.4 1 340px"><p style="margin: 0 0 16px; font-size: 18px">Raspberry Pi stations with software-defined radios record satellites as they pass. Our microservices schedule passes, decode the images and stream live status to a React dashboard.</p><p style="margin: 0; font-size: 16px; color: #c5d6ff">Python, FastAPI, Spring Boot, PostgreSQL, Docker, AWS, React</p></div>
+</article>
+<article style="flex: 1 1 310px; background: #ffffff; border: 1px solid #dfe4f7; border-radius: 24px; padding: 28px">
+<h3 style="margin: 0 0 8px; font-size: 24px; font-weight: 700">Kunde Code</h3><p style="margin: 0 0 14px">A trilingual AI assistant that helps Sudanese newcomers find community resources, shaped by research with community members.</p><p style="margin: 0; font-size: 16px; color: #4d5a9b">Python, RAG, embeddings</p>
+</article>
+<article style="flex: 1 1 310px; background: #ffffff; border: 1px solid #dfe4f7; border-radius: 24px; padding: 28px">
+<h3 style="margin: 0 0 8px; font-size: 24px; font-weight: 700">UO Navigate</h3><p style="margin: 0 0 14px">A 5-page website for a fictional 3D campus map. I led the team of 5, and we deployed it and presented it to the class.</p><p style="margin: 0; font-size: 16px; color: #4d5a9b">HTML, CSS, JavaScript, GitHub Pages</p>
+</article>
+<article style="flex: 1 1 310px; background: #ffffff; border: 1px solid #dfe4f7; border-radius: 24px; padding: 28px">
+<h3 style="margin: 0 0 8px; font-size: 24px; font-weight: 700">Chatr</h3><p style="margin: 0 0 14px">A desktop chat app with real-time messages over TCP sockets. I fixed its freezing interface with multithreading.</p><p style="margin: 0; font-size: 16px; color: #4d5a9b">Python, Tkinter, sockets, threading</p>
+</article>
+<article style="flex: 1 1 400px; background: #ffffff; border: 1px solid #dfe4f7; border-radius: 24px; padding: 28px">
+<h3 style="margin: 0 0 8px; font-size: 24px; font-weight: 700">AniMatch</h3><p style="margin: 0 0 14px">Recommends anime from the titles you've watched or the genres you like, with cover art pulled from a live API.</p><p style="margin: 0; font-size: 16px; color: #4d5a9b">Python, Tkinter, Jikan REST API</p>
+</article>
+<article style="flex: 1 1 400px; background: #ffffff; border: 1px solid #dfe4f7; border-radius: 24px; padding: 28px">
+<h3 style="margin: 0 0 8px; font-size: 24px; font-weight: 700">Cookly</h3><p style="margin: 0 0 14px">Tell it your ingredients and it finds the closest recipes. You can save new ones too.</p><p style="margin: 0; font-size: 16px; color: #4d5a9b">Python, Tkinter, regular expressions</p><a href="https://github.com/tahaamoum/Cookly" style="display: inline-block; margin-top: 8px; padding: 10px 0; font-weight: 600">View Cookly on GitHub</a>
+</article>
+</div>
+</section>
+
+<section id="about" style="display: flex; flex-wrap: wrap; gap: 20px 64px; padding-bottom: 96px">
+<h2 style="flex: 1 1 240px; margin: 0; font-size: 40px; line-height: 1.1; font-weight: 700; letter-spacing: -0.025em">About me</h2>
+<div style="flex: 2.4 1 420px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-size: 24px; line-height: 1.4">I'm a first-year Software Engineering student at uOttawa, and I love to code.</p>
+<p style="margin: 0; color: #3b478d; max-width: 62ch">I'm always building something. So far that's meant desktop apps, an AI assistant and now satellite ground stations. I also took part in the Hack the Hill III hackathon, and I speak English, French and Arabic.</p>
+</div>
+</section>
+</div>
+
+<footer id="contact" style="background: #b9d4fd">
+<div style="max-width: 1200px; box-sizing: border-box; margin: 0 auto; padding: 56px clamp(20px, 4vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 40px">
+<a href="mailto:mamoum071@uottawa.ca" style="font-size: clamp(23px, 4vw, 44px); line-height: 1.2; font-weight: 700; letter-spacing: -0.025em">mamoum071@uottawa.ca</a>
+<div style="display: flex; gap: 28px; font-weight: 500"><a href="https://github.com/tahaamoum" style="padding: 10px 0">GitHub</a><a href="https://www.linkedin.com/in/taha-amoum/" style="padding: 10px 0">LinkedIn</a></div>
+</div>
+</footer>
+</div>
+<script>
+const LAND = '000000000809012924602484a080801234026e00c048083023270062cccc098917213f6f6635e5b7b8f7f75edefedfd9fbdb6f6fef7facadd7f7b7f7f7dedacbdb597bbf7f65edecac959fb3b2337e6e4acdd959593337a566ec8c9c9b9312b37eee4fccc909f93337a7e7e4ccdc9b9393737e6e4fcdc969b93737a7e6e4dcde9b9353727e6e4fc9c9a9393737a7e4e4dcde9b9353727a6e67cdc9a9393737a6e6e4dc8c8b93d37272664dc9c989391323a7e4f4dc8a8391137a6e6e4dc9c9893517272664d48c9a8393137a664c4ec989093513262664d49c988113137a664e4cc8c909193326a664c48c8e9193523a764c4dc88909153326a464f4889a9113523a624c49c8e929153726a464d48c929353527a6a4c49c9a9293537a6a4e41498929352527a4a4c49c929213537a4a4e4149a929252523a0a4949c929213505a4a4e41492928252522a4a4941c929251525a4a0c49492928252582a6a49410929253414a4a0c0949292025358284a49418929251404a6a0c090929202525828084d410121251404a4a0f0109a9202425828084d41012825250486a090109a9202415808080d41612825240482a09010928202405848080141212025040482a0b010120a02405848280901212025251582a29010121a02404a4828010521a025251480829050120a8240494828010501a025251480829054120a0240494828000501a0a0051400828454500a0200410828000501a8a0051400828450500a0201510a28000501a8a0041502a20450100a0241510a28044500a0a0041402a22454500a0041510a28244500a0a8041012a22454540a0841411a20240500a8a80410128200545c0a0841411820260504a0a80410128200705c8a0841411820260504a0a8041012a20054480a0841410820260500a0a0041092820050480a0041410820240500a0a0041092820050480a8041411822250500a080041582820050480a0041411822050500a8800415828220545a0a804111182a050500a880041182222054120a804111182a050440a880041182222054128a8041111822054440a8200511822220540a888041501a22054440a8200511822024540a888041501a22054040a80c1111822024540a808041101222054040a8041111822024540a808041103222054040a8041101822024440a80804110320205404888041101820064040a008001002202050048080410010200400408008000002002040080000010010200400408008000002002040080000010010000402000000100002000000080000000010000402000000100002002000080000000000000400000000100000000020080000000020000000000000100000004000080000000020000000000000100000004000000000000020000000000000000000004000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004040000921012424a44484909292525a7a4b4b69e92d2db5e5a4fcfe9f97f3fb7e7edfcbebf97dbfb7e7f7fefffefff', N = 9000, TAU = Math.PI * 2, TILT = 0.42;
+const HOME = { lat: 45.42 * Math.PI / 180, lon: -75.7 * Math.PI / 180 };
+const HELLO = ['Hello from Ottawa', 'Bonjour d’Ottawa', 'مرحبًا من أوتاوا'];
+const SATS = [
+{ short: 'Ground stations', name: 'Satellite Ground Station Network', line: 'Raspberry Pi stations that record satellites as they pass overhead. In progress with a team of 12.', r: 1.3, inc: 0.5, node: 0.3, ph: 5.6, sp: 0.26 },
+{ short: 'Kunde Code', name: 'Kunde Code', line: 'An AI assistant in three languages that helps Sudanese newcomers find community resources.', r: 1.2, inc: 1.15, node: 1.2, ph: 0.4, sp: -0.22 },
+{ short: 'UO Navigate', name: 'UO Navigate', line: 'A website for a fictional 3D campus map of uOttawa. I led the team of 5.', r: 1.25, inc: -0.6, node: 2.1, ph: 2.6, sp: 0.2 },
+{ short: 'Chatr', name: 'Chatr', line: 'A desktop chat app that sends messages in real time, with typing indicators and two themes.', r: 1.15, inc: 0.15, node: 0, ph: 3.9, sp: 0.3 },
+{ short: 'AniMatch', name: 'AniMatch', line: 'Finds your next anime from what you have already watched.', r: 1.28, inc: -1.1, node: 0.7, ph: 5.1, sp: -0.24 },
+{ short: 'Cookly', name: 'Cookly', line: 'Turns the ingredients you have into recipe matches.', r: 1.18, inc: 0.85, node: 2.8, ph: 0.2, sp: 0.28 }
+];
+const cT = Math.cos(TILT), sT = Math.sin(TILT);
+function view(x, y, z, rot) {
+const c = Math.cos(rot), s = Math.sin(rot), X = x * c - z * s, Z = x * s + z * c;
+return [X, y * cT - Z * sT, y * sT + Z * cT];
+}
+class Globe {
+constructor(el) {
+this.el = el;
+this.state = { sel: 0 };
+this.t = 0; this.drag = 0; this.vel = 0; this.pos = []; this.touched = false; this.visible = true;
+this.dots = [];
+const ga = Math.PI * (3 - Math.sqrt(5)), hy = Math.sin(HOME.lat), hx = Math.cos(HOME.lat) * Math.sin(HOME.lon), hz = Math.cos(HOME.lat) * Math.cos(HOME.lon);
+for (let i = 0; i < N; i++) {
+if (!(parseInt(LAND[i >> 2], 16) >> (i & 3) & 1)) continue;
+const y = 1 - 2 * (i + 0.5) / N, q = Math.sqrt(1 - y * y), lon = i * ga;
+const x = q * Math.sin(lon), z = q * Math.cos(lon);
+this.dots.push([x, y, z, Math.acos(Math.max(-1, Math.min(1, x * hx + y * hy + z * hz)))]);
+}
+}
+init() {
+const el = this.el; if (!el) return;
+this.mq = matchMedia('(prefers-reduced-motion: reduce)');
+this.onMq = () => { this.start(); }; this.mq.addEventListener('change', this.onMq);
+this.ro = new ResizeObserver(() => this.draw()); this.ro.observe(el);
+this.io = new IntersectionObserver((e) => { this.visible = e[e.length - 1].isIntersecting; this.start(); }); this.io.observe(el);
+const at = (e) => { const b = el.getBoundingClientRect(), k = el.clientWidth / b.width; return [(e.clientX - b.left) * k, (e.clientY - b.top) * k]; };
+const hit = (p) => { let best = -1, d = 30; this.pos.forEach((s, i) => { const q = Math.hypot(s.x - p[0], s.y - p[1]); if (!s.hid && q < d) { d = q; best = i; } }); return best; };
+el.onpointerdown = (e) => { const p = at(e); this.down = { x: p[0], last: p[0], moved: 0 }; this.vel = 0; try { el.setPointerCapture(e.pointerId); } catch (_) {} };
+el.onpointermove = (e) => {
+const p = at(e);
+if (!this.down) { el.style.cursor = hit(p) >= 0 ? 'pointer' : 'grab'; return; }
+const dx = p[0] - this.down.last; this.down.last = p[0]; this.down.moved += Math.abs(dx);
+this.vel = -dx / (el.clientWidth * 0.35); this.drag += this.vel; el.style.cursor = 'grabbing';
+if (this.mq.matches) this.draw();
+};
+el.onpointerup = (e) => { const h = hit(at(e)); if (this.down && this.down.moved < 6 && h >= 0) this.choose(h); this.down = null; el.style.cursor = 'grab'; };
+el.onpointercancel = () => { this.down = null; };
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => this.draw());
+this.start();
+}
+choose(i) { this.touched = true; this.select(i); }
+select(i) {
+this.state.sel = i;
+document.getElementById('satName').textContent = SATS[i].name + '.';
+document.getElementById('satLine').textContent = SATS[i].line;
+document.querySelectorAll('#pills button').forEach((b, k) => b.setAttribute('aria-pressed', String(k === i)));
+if (this.mq && this.mq.matches) this.draw();
+}
+start() {
+cancelAnimationFrame(this.raf); this.prev = 0; this.draw();
+if (this.gone || !this.visible || this.mq.matches) return;
+const step = (now) => {
+const dt = this.prev ? Math.min(0.05, (now - this.prev) / 1000) : 0; this.prev = now; this.t += dt;
+if (!this.down) { this.drag += this.vel; this.vel *= 0.94; if (Math.abs(this.vel) < 0.002) { this.drag = ((this.drag + Math.PI) % TAU + TAU) % TAU - Math.PI; this.drag *= 1 - dt * 0.5; } }
+if (!this.touched) { const k = Math.floor(this.t / 6) % SATS.length; if (k !== this.state.sel) this.select(k); }
+this.draw(); this.raf = requestAnimationFrame(step);
+};
+this.raf = requestAnimationFrame(step);
+}
+draw() {
+const el = this.el; if (!el || !el.clientWidth) return;
+const S = el.clientWidth, dpr = Math.min(2, window.devicePixelRatio || 1), px = Math.round(S * dpr);
+if (el.width !== px) { el.width = px; el.height = px; }
+const g = el.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, S, S);
+const C = S / 2, R = S * 0.355, u = S / 640, t = this.t, sel = this.state.sel;
+const rot = HOME.lon + 0.4 + 0.3 * Math.sin(t * 0.17) + this.drag;
+g.lineCap = 'round'; g.lineJoin = 'round';
+let gr = g.createRadialGradient(C, C, R * 0.9, C, C, R * 1.38);
+gr.addColorStop(0, 'rgba(255,255,255,0.75)'); gr.addColorStop(0.35, 'rgba(250,226,248,0.35)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+g.fillStyle = gr; g.fillRect(0, 0, S, S);
+const satAt = (s, a) => {
+const x = Math.cos(a), y = Math.sin(a) * Math.sin(s.inc), z = Math.sin(a) * Math.cos(s.inc);
+const v = view(x, y, z, s.node + this.drag); return [v[0] * s.r, v[1] * s.r, v[2] * s.r];
+};
+const orbits = (front) => {
+SATS.forEach((s, i) => {
+const on = i === sel;
+g.beginPath(); let pen = false;
+for (let k = 0; k <= 120; k++) { const p = satAt(s, k / 120 * TAU); if ((p[2] >= 0) === front) { if (pen) g.lineTo(C + p[0] * R, C - p[1] * R); else g.moveTo(C + p[0] * R, C - p[1] * R); pen = true; } else pen = false; }
+g.strokeStyle = front ? 'rgba(255,255,255,0.55)' : 'rgba(255,255,255,0.28)'; g.lineWidth = u; g.stroke();
+const a = s.ph + t * s.sp, n = 44, dir = Math.sign(s.sp), span = on ? 2.1 : 1.3;
+for (let k = n; k > 0; k--) {
+const p = satAt(s, a - dir * span * k / n), q = satAt(s, a - dir * span * (k - 1) / n);
+if ((q[2] >= 0) !== front) continue;
+const f = Math.pow(1 - k / n, 1.6) * (front ? 1 : 0.4);
+[[on ? 15 : 9, '246,178,226', 0.32], [on ? 7 : 4, '255,214,240', 0.6], [on ? 2.6 : 1.6, '255,255,255', 1]].forEach((L) => {
+g.beginPath(); g.moveTo(C + p[0] * R, C - p[1] * R); g.lineTo(C + q[0] * R, C - q[1] * R);
+g.strokeStyle = 'rgba(' + L[1] + ',' + (L[2] * f).toFixed(3) + ')'; g.lineWidth = L[0] * u * (0.3 + 0.7 * f); g.stroke();
+});
+}
+});
+};
+orbits(false);
+gr = g.createRadialGradient(C - R * 0.35, C - R * 0.45, R * 0.1, C, C, R);
+gr.addColorStop(0, 'rgba(240,246,255,0.92)'); gr.addColorStop(0.55, 'rgba(178,204,252,0.86)'); gr.addColorStop(0.88, 'rgba(126,152,228,0.88)'); gr.addColorStop(1, 'rgba(206,176,232,0.95)');
+g.fillStyle = gr; g.beginPath(); g.arc(C, C, R, 0, TAU); g.fill();
+const wave = this.mq && this.mq.matches ? 0.55 : (t * 0.42) % 2.6;
+const b = [[], [], [], []], c = Math.cos(rot), s0 = Math.sin(rot);
+for (const d of this.dots) {
+const X = d[0] * c - d[2] * s0, Z = d[0] * s0 + d[2] * c, y = d[1] * cT - Z * sT, z = d[1] * sT + Z * cT;
+if (z < 0) continue;
+const w = Math.abs(d[3] - wave) < 0.09 && wave < 2.3;
+const lift = w ? 1.025 : 1; b[w ? 3 : z < 0.3 ? 0 : z < 0.62 ? 1 : 2].push(C + X * R * lift, C - y * R * lift, z);
+}
+[['rgba(43,58,158,0.4)', 1.5], ['rgba(36,50,146,0.72)', 1.9], ['#1f2b86', 2.2], ['#c23f94', 3.2]].forEach((m, i) => {
+g.fillStyle = m[0]; g.beginPath(); const l = b[i], r = m[1] * u;
+for (let k = 0; k < l.length; k += 3) { g.moveTo(l[k] + r, l[k + 1]); g.arc(l[k], l[k + 1], r, 0, TAU); }
+g.fill();
+});
+for (let k = 0; k < 7; k++) {
+const a = -2.5 + k * 0.13 + 0.25 * Math.sin(t * 0.3 + k), len = 1.5 + 0.35 * Math.sin(t * 0.23 + k * 2), rr = R * (0.985 + k * 0.011), ox = (k - 3) * 1.6 * u;
+[[9, 'rgba(248,190,230,0.13)'], [3, 'rgba(255,225,244,0.4)'], [1.1, 'rgba(255,255,255,0.9)']].forEach((L) => { g.beginPath(); g.arc(C + ox, C, rr, a, a + len); g.strokeStyle = L[1]; g.lineWidth = L[0] * u; g.stroke(); });
+}
+orbits(true);
+const h = view(Math.cos(HOME.lat) * Math.sin(HOME.lon), Math.sin(HOME.lat), Math.cos(HOME.lat) * Math.cos(HOME.lon), rot);
+const homeUp = h[2] > 0;
+this.pos = SATS.map((s) => { const p = satAt(s, s.ph + t * s.sp), q = satAt(s, s.ph + t * s.sp + 0.02); return { x: C + p[0] * R, y: C - p[1] * R, z: p[2], hid: p[2] < 0 && Math.hypot(p[0], p[1]) < 1, ang: Math.atan2(-(q[1] - p[1]), q[0] - p[0]), v: p }; });
+const T = this.pos[sel].v, tl = Math.hypot(T[0], T[1], T[2]), e = T.map((x) => x / tl), om = Math.acos(Math.max(-1, Math.min(1, h[0] * e[0] + h[1] * e[1] + h[2] * e[2]))), so = Math.sin(om) || 1;
+const arc = (f) => { const A = Math.sin((1 - f) * om) / so, B = Math.sin(f * om) / so, r = 1 + (tl - 1) * f + 0.16 * Math.sin(Math.PI * f); return [(h[0] * A + e[0] * B) * r, (h[1] * A + e[1] * B) * r, (h[2] * A + e[2] * B) * r]; };
+const seen = (p) => p[2] > 0 || Math.hypot(p[0], p[1]) > 1;
+g.beginPath(); let pen = false;
+for (let k = 0; k <= 60; k++) { const p = arc(k / 60); if (seen(p)) { if (pen) g.lineTo(C + p[0] * R, C - p[1] * R); else g.moveTo(C + p[0] * R, C - p[1] * R); pen = true; } else pen = false; }
+g.strokeStyle = 'rgba(194,63,148,0.25)'; g.lineWidth = 6 * u; g.stroke(); g.strokeStyle = '#c23f94'; g.lineWidth = 2 * u; g.stroke();
+for (let k = 0; k < 3; k++) { const p = arc((t * 0.45 + k / 3) % 1); if (seen(p)) { g.fillStyle = '#ffffff'; g.strokeStyle = '#c23f94'; g.lineWidth = 2 * u; g.beginPath(); g.arc(C + p[0] * R, C - p[1] * R, 4.5 * u, 0, TAU); g.fill(); g.stroke(); } }
+this.pos.map((p, i) => [p, i]).filter((q) => !q[0].hid).sort((m, n) => m[0].z - n[0].z).forEach((q) => {
+const p = q[0], on = q[1] === sel, k = (on ? 1.3 : 1) * Math.max(0.66, u) * (0.92 + 0.1 * p.z);
+g.save(); g.translate(p.x, p.y); g.rotate(p.ang); g.fillStyle = on ? '#c23f94' : '#4a63cf'; g.strokeStyle = '#ffffff'; g.lineWidth = 1.2;
+[-1, 1].forEach((d) => { g.beginPath(); g.rect(-6 * k, d > 0 ? 15 * k : -29 * k, 12 * k, 14 * k); g.fill(); g.stroke(); });
+g.restore();
+g.beginPath(); g.arc(p.x, p.y, 14 * k, 0, TAU); g.fillStyle = on ? '#1b2470' : '#ffffff'; g.fill(); g.lineWidth = 1.5; g.strokeStyle = on ? '#ffffff' : '#4a63cf'; g.stroke();
+g.fillStyle = on ? '#ffffff' : '#1b2470'; g.font = '700 ' + (15 * k).toFixed(1) + 'px "IBM Plex Sans", sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(q[1] + 1), p.x, p.y + k);
+});
+if (homeUp) {
+const x = C + h[0] * R, y = C - h[1] * R;
+g.beginPath(); g.arc(x, y, 7 * u, 0, TAU); g.fillStyle = '#c23f94'; g.fill(); g.strokeStyle = '#ffffff'; g.lineWidth = 2.5 * u; g.stroke();
+const msg = HELLO[Math.floor(t / 3) % 3], fs = Math.max(13, 16 * u);
+g.font = '500 ' + fs + 'px "IBM Plex Sans", "IBM Plex Sans Arabic", sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+const w = g.measureText(msg).width + fs * 1.6, hh = fs * 2.1, off = 16 * u + hh / 2, lx = Math.max(w / 2 + 2, Math.min(S - w / 2 - 2, x));
+const room = (yy) => Math.min(...this.pos.map((p) => p.hid ? 999 : Math.hypot(Math.max(0, Math.abs(p.x - lx) - w / 2), p.y - yy)));
+if (this.side === undefined) this.side = 0;
+const want = room(y + off) >= 34 * u ? 1 : room(y - off) >= 34 * u ? -1 : (this.goal || 1); this.goal = want; this.side = this.side ? this.side + (want - this.side) * 0.12 : want;
+const ly = y + off * this.side;
+g.beginPath(); if (g.roundRect) g.roundRect(lx - w / 2, ly - hh / 2, w, hh, hh / 2); else g.rect(lx - w / 2, ly - hh / 2, w, hh);
+g.fillStyle = '#ffffff'; g.fill(); g.fillStyle = '#1b2470'; g.fillText(msg, lx, ly + 1);
+}
+}
+}
+
+const globe = new Globe(document.getElementById('globe'));
+SATS.forEach((s, i) => {
+const b = document.createElement('button');
+b.type = 'button';
+b.textContent = (i + 1) + '\u00a0 ' + s.short;
+b.onclick = () => globe.choose(i);
+document.getElementById('pills').append(b);
+});
+globe.select(0);
+globe.init();
+</script>
+</body>
+</html>
